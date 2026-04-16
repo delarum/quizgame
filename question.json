@@ -1,0 +1,59 @@
+{
+  "custom": [
+    {
+      "question": "What does CPU stand for?",
+      "choices": {
+        "A": "Central Processing Unit",
+        "B": "Computer Personal Unit",
+        "C": "Central Peripheral Unit",
+        "D": "Core Processing Utility"
+      },
+      "answer": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which programming language is known as the 'language of the web'?",
+      "choices": {
+        "A": "Python",
+        "B": "Java",
+        "C": "JavaScript",
+        "D": "C++"
+      },
+      "answer": "C",
+      "difficulty": "easy"
+    },
+    {
+      "question": "What does HTML stand for?",
+      "choices": {
+        "A": "Hyper Text Markup Language",
+        "B": "High Tech Modern Language",
+        "C": "Hyper Transfer Markup Links",
+        "D": "Home Tool Markup Language"
+      },
+      "answer": "A",
+      "difficulty": "easy"
+    },
+    {
+      "question": "Which data structure uses LIFO (Last In First Out)?",
+      "choices": {
+        "A": "Queue",
+        "B": "Stack",
+        "C": "Tree",
+        "D": "Linked List"
+      },
+      "answer": "B",
+      "difficulty": "medium"
+    },
+    {
+      "question": "What is the time complexity of binary search?",
+      "choices": {
+        "A": "O(n)",
+        "B": "O(n²)",
+        "C": "O(log n)",
+        "D": "O(1)"
+      },
+      "answer": "C",
+      "difficulty": "hard"
+    }
+  ]
+}

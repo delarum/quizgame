@@ -60,3 +60,8 @@ python quiz.py custom_questions.json
  40–59% _ You can do better! 
  0–39%  _  You should know more!        
 
+## known bugs
+None
+ ## Support nad Contact information
+ **email:** delarum7@gmail.com
+ **Phone number:** 0792651083
